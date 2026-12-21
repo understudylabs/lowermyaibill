@@ -36,7 +36,7 @@ Every recommendation is a static code finding that requires measurement before a
 
 ## Optional follow-up
 
-At the end of a generated report, a person may optionally enter their name, work email, and company to request help acting on the audit. Submitting the form calls `POST https://api.understudylabs.com/v1/lmab/leads`; it requires no API key. The report does not send the repository name, source code, scan output, or findings. The form requires an explicit consent check before it sends anything.
+At the end of a generated report, a person may optionally enter their name, work email, and company to request help acting on the audit. Submitting the form calls `POST https://api.orchestra.ai/v1/lmab/leads`; it requires no API key. The report does not send the repository name, source code, scan output, or findings. The form requires an explicit consent check before it sends anything.
 
 ## Files it writes
 

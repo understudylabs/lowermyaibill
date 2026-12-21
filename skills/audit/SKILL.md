@@ -51,7 +51,7 @@ Produce the best defensible local report available from repository code. Do not 
 
    ```sh
    curl --fail-with-body --silent --show-error \
-     --request POST https://api.understudylabs.com/v1/lmab/leads \
+     --request POST https://api.orchestra.ai/v1/lmab/leads \
      --header 'content-type: application/json' \
      --data '{"email":"USER_PROVIDED_EMAIL","consent":true,"source":"lmab-agent"}'
    ```
