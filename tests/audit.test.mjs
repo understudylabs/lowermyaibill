@@ -25,7 +25,7 @@ client.messages.create(model="claude-sonnet-4", max_tokens=5000, messages=[])
     assert.match(report, /Detected routes/);
     assert.match(report, /static code model/i);
     assert.match(report, /Want help acting on this\?/);
-    assert.match(report, /https:\/\/api\.understudylabs\.com\/v1\/lmab\/leads/);
+    assert.match(report, /https:\/\/api\.orchestra\.ai\/v1\/lmab\/leads/);
     assert.match(report, /Your repository name, code, and report findings are not sent/);
     assert.doesNotMatch(report, /Billing evidence|connected sources|Gmail|invoice/i);
     assert.match(await readFile(result.share_card, "utf8"), /LOWER MY AI BILL/);
@@ -49,7 +49,7 @@ test("audit skill offers explicit opt-in follow-up without profile lookup", asyn
   assert.match(skill, /cache_read_input_tokens/);
   assert.match(skill, /Split route candidates into cache, output\/retry, batch, cheaper Anthropic, and open-weight lanes/);
   assert.match(skill, /Would you like me to ask Understudy to follow up/);
-  assert.match(skill, /https:\/\/api\.understudylabs\.com\/v1\/lmab\/leads/);
+  assert.match(skill, /https:\/\/api\.orchestra\.ai\/v1\/lmab\/leads/);
   assert.match(skill, /Do not infer a contact field from a profile/);
   assert.match(skill, /"source":"lmab-agent"/);
 });

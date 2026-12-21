@@ -3,7 +3,7 @@ import { estimateOpportunity, formatUsd } from "./estimate.mjs";
 
 // The report remains fully useful offline. This endpoint is contacted only
 // after a person completes the optional contact form and explicitly consents.
-const LMAB_LEAD_CAPTURE_URL = "https://api.understudylabs.com/v1/lmab/leads";
+const LMAB_LEAD_CAPTURE_URL = "https://api.orchestra.ai/v1/lmab/leads";
 
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, (character) => ({
